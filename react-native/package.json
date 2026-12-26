@@ -1,0 +1,21 @@
+{
+  "name": "@purple-ai/engage-push",
+  "version": "1.0.0",
+  "description": "Purple Engage Push SDK for React Native and Expo (with Expo Config Plugin)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "plugin",
+    "app.plugin.js"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/index.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "license": "MIT"
+}
