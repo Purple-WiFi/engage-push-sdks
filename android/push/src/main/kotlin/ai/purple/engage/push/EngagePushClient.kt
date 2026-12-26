@@ -59,8 +59,10 @@ interface EngagePushStorage {
 class InMemoryEngageStorage : EngagePushStorage {
     private val map = mutableMapOf<String, String>()
     override fun getString(key: String): String? = synchronized(map) { map[key] }
-    override fun putString(key: String, value: String?) = synchronized(map) {
-        if (value == null) map.remove(key) else map[key] = value
+    override fun putString(key: String, value: String?) {
+        synchronized(map) {
+            if (value == null) map.remove(key) else map[key] = value
+        }
     }
 }
 
